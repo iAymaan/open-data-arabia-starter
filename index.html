@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="قالب ثنائي اللغة للبحث في البيانات وتصفيتها وعرضها كجدول ورسم بياني.">
+<title>Open Data Arabia Starter | استكشف البيانات المفتوحة</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" dir="ltr" href="./"><img src="logo.png" alt="" width="32" height="32">Open Data Arabia Starter</a><a href="https://github.com/iAymaan/open-data-arabia-starter">GitHub ↗</a></nav></header>
+<main class="wrap">
+<section class="hero"><img src="logo.png" alt="" width="80" height="80"><h1 id="page-title">استكشف البيانات المفتوحة</h1><p id="intro">قالب ثنائي اللغة للبحث في البيانات وتصفيتها وعرضها كجدول ورسم بياني.</p></section>
+<section class="panel">
+  <h2 id="filters-title">البحث والتصفية</h2>
+  <p id="source-note">بيانات تجريبية مصطنعة عن عدد المشاريع في مدن عربية.</p>
+  <div class="controls" aria-labelledby="filters-title" role="group">
+    <label><span id="search-label">المدينة أو الدولة</span><input id="search" type="search"></label>
+    <label><span id="country-label">الدولة</span><select id="country"></select></label>
+    <label><span id="year-label">السنة</span><select id="year"></select></label>
+    <button id="language" type="button" lang="en">English</button>
+  </div>
+  <p id="status" role="status"></p>
+</section>
+<section class="panel">
+  <h2 id="chart-title">إجمالي المشاريع حسب الدولة</h2>
+  <div id="chart"></div>
+</section>
+<section class="panel">
+  <h2 id="table-title">البيانات</h2>
+  <div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-title">
+    <table><thead><tr><th id="city-head" scope="col">المدينة</th><th id="country-head" scope="col">الدولة</th><th id="year-head" scope="col">السنة</th><th id="projects-head" scope="col">المشاريع</th></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+  <a id="csv-link" href="data.csv" download>نزّل البيانات بصيغة CSV</a>
+</section>
+
+</main>
+<footer class="wrap"><a href="https://github.com/iAymaan/open-data-arabia-starter/blob/main/LICENSE">MIT</a><span>Open Data Arabia Starter</span></footer>
+</body>
+</html>
